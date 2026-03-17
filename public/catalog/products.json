@@ -1,0 +1,56 @@
+[
+  {
+    "id": "forme-001",
+    "title": "The Everyday Shirt",
+    "category": "Clothing",
+    "price": 78,
+    "image": "/catalog/shirt.jpg",
+    "description": "A clean button-front silhouette in a soft white palette. Wear it loosely over tailored trousers or open over a simple base layer.",
+    "brand": "FORME"
+  },
+  {
+    "id": "forme-002",
+    "title": "The Soft Knit",
+    "category": "Clothing",
+    "price": 115,
+    "image": "/catalog/knit.jpg",
+    "description": "An easy, relaxed knit in warm oat. A textured finish and generous shape bring a softer note to an everyday wardrobe.",
+    "brand": "FORME"
+  },
+  {
+    "id": "forme-003",
+    "title": "The City Coat",
+    "category": "Clothing",
+    "price": 240,
+    "image": "/catalog/coat.jpg",
+    "description": "A long, understated silhouette in stone. Defined lapels and an effortless drape make this the finishing layer for the city.",
+    "brand": "FORME"
+  },
+  {
+    "id": "forme-004",
+    "title": "The Sculpted Bag",
+    "category": "Bags",
+    "price": 165,
+    "image": "/catalog/bag.jpg",
+    "description": "A curved carryall in deep black. Rounded handles and a pared-back silhouette balance everyday function with a sculptural shape.",
+    "brand": "FORME"
+  },
+  {
+    "id": "forme-005",
+    "title": "The Daily Tote",
+    "category": "Bags",
+    "price": 145,
+    "image": "/catalog/tote.jpg",
+    "description": "An open-top tote in a warm tobacco tone. Long handles and a simple profile give everyday essentials a considered home.",
+    "brand": "FORME"
+  },
+  {
+    "id": "forme-006",
+    "title": "The Frame Sunglasses",
+    "category": "Accessories",
+    "price": 65,
+    "image": "/catalog/sunglasses.jpg",
+    "description": "Angular black frames with a clean, graphic profile. A small finishing detail for an otherwise understated look.",
+    "brand": "FORME"
+  }
+]
